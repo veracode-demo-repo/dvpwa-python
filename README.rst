@@ -3,7 +3,7 @@
 ===============================================
 DVPWA -- Damn Vulnerable Python Web Application
 ===============================================
-sss
+sssssss
 .. image:: https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-diresssssct.svg
    :alt: StandWithUkraine
    :align: center
